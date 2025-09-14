@@ -32,8 +32,7 @@ npm install
 ## 🏃‍♀️ Run the project
 
 ```bash
-
-npm run star:dev
+npm run start:dev
 ```
 
 ---
@@ -46,10 +45,19 @@ Body:
 
 ```bash
 {
-    "prompt": ""How could I catch a triger fish?"
+    "prompt": "How can I catch a Triggerfish?",
+    "game": "stardew_valley"
 }
 
 ```
+
+Accepted values for `game`:
+
+- `stardew_valley`
+- `valorant`
+- `overwatch_2`
+- `hollow_knight`
+- `rdr2`
 
 Response:
 
